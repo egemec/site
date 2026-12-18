@@ -1195,3 +1195,13 @@ footer {
 .gallery-item figcaption { padding:12px 14px; font-size:.85rem; font-weight:600; color:var(--text); }
 @media (max-width:1024px){ .gallery-grid{grid-template-columns:repeat(2,1fr);} }
 @media (max-width:480px){ .gallery-grid{grid-template-columns:repeat(2,1fr);} .gallery-item img{height:110px;} }
+
+/* ── PERGUNTAS FREQUENTES ── */
+#faq { background:var(--dark); }
+.faq-list { max-width:900px; margin:36px auto 0; display:flex; flex-direction:column; gap:14px; }
+.faq-item { background:var(--dark-3); border:1px solid rgba(255,255,255,.06); border-radius:12px; padding:22px 26px; }
+.faq-item summary { cursor:pointer; font-family:'Barlow Condensed',sans-serif; font-size:1.3rem; font-weight:800; color:var(--white); line-height:1.2; }
+.faq-item p { margin-top:14px; font-size:1rem; line-height:1.75; color:var(--muted); max-width:780px; }
+.faq-item a { color:var(--blue); }
+@media (max-width:768px){ .faq-item{padding:20px;} .faq-item summary{font-size:1.15rem;} }
+.service-card h3 { white-space:normal; }
